@@ -14,7 +14,28 @@
 
 ---
 
-## Highlights
+## The Wameed platform
+
+| Part | What it is | Who uses it |
+|---|---|---|
+| **Wameed Player** | The TV and phone app shown below | Viewers |
+| **Wameed Server** | Web admin: panels, customers, codes, channel and movie merging, line status, alerts. No video passes through it. | Providers |
+| **Wameed Node** *(optional)* | A Docker stream proxy that shares one subscription with many viewers and switches sources automatically | Providers with shared lines |
+
+**Two delivery modes**, chosen per customer:
+- **Direct mode**: video goes straight from the provider's panel to the app. Nothing to host.
+- **Node mode**: video goes through the provider's Wameed Node, so one line can serve a whole
+  family.
+
+**Three types of user**:
+- **Viewers** watch, using only a code.
+- **Providers** sign up themselves and manage only their own customers.
+- **The platform owner** sees providers and health, never their customers.
+
+📖 **[How it works](docs/HOW-IT-WORKS.md)** · **[Features and how-to](docs/GUIDE.md)** ·
+**[Install guide](INSTALL.md)**
+
+## Highlights (Wameed Player)
 
 - **Sign in with a 6-character code** from your provider. There is nothing else to type with the
   remote. A server address with username and password (Xtream Codes), or an M3U link, also works.
