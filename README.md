@@ -1,6 +1,6 @@
 <p align="center"><img src="screenshots/banner.png" alt="Wameed" width="640"></p>
 
-# Wameed · وميض
+# Wameed · وميض: IPTV player, IPTV proxy and panel manager
 
 **Everything you watch, in a flash.** Wameed is an IPTV player built for the TV first. It runs on
 **Android TV, Google TV, NVIDIA Shield, Chromecast with Google TV and Android phones**, in
@@ -72,6 +72,27 @@
   - an Android phone or tablet with Android 7.0 or newer.
 - An IPTV subscription from your provider: a Wameed code, or Xtream Codes or M3U details.
 
+## Disclaimer
+
+**Wameed is provided free, for personal and non-commercial use only, "as is", without any
+warranty.**
+
+- Wameed is **software only**: a player, a management panel and a stream proxy. It does **not**
+  include, host, sell, provide or link to any channels, movies, series or IPTV subscriptions.
+- **Whoever downloads, installs or runs Wameed takes full responsibility** for:
+  - the content they watch or make available;
+  - the subscriptions and sources they connect;
+  - any sharing, relaying or redistribution of a provider's traffic through Wameed Server or
+    Wameed Node, including how many people use one subscription.
+- Make sure you have the right to use and share every source you add, and follow your
+  provider's terms and the laws of your country. Sharing a subscription beyond what your provider
+  allows may break its terms.
+- The authors are **not responsible** for how Wameed is used, for any content played through it,
+  or for any loss, ban or legal claim that results.
+- Wameed has no affiliation with any IPTV provider, broadcaster or channel. Channel names, logos
+  and posters belong to their owners and are shown only to identify them. Movie and series
+  details come from TMDB.
+
 ## Privacy
 
 Your sign-in details stay on the device, encrypted. Wameed never shows them or exports them.
@@ -82,3 +103,10 @@ API but is not endorsed or certified by TMDB.
 
 <sub>This repository is the public page for Wameed: screenshots and the install guide. New releases
 are published at wameed.stream.</sub>
+
+<sub>**Keywords:** IPTV player · IPTV proxy · IPTV restream · IPTV relay · IPTV panel manager ·
+Xtream Codes player · Xtream Codes proxy · M3U player · M3U playlist proxy · HDHomeRun emulator ·
+Android TV IPTV app · Google TV IPTV · NVIDIA Shield IPTV · Chromecast IPTV · Fire TV ·
+Arabic IPTV player · مشغل IPTV عربي · IPTV failover · stream sharing · multi-provider IPTV ·
+channel merge · VOD · movies and series · TMDB · Docker IPTV proxy · self-hosted IPTV ·
+Downloader code · وميض</sub>
