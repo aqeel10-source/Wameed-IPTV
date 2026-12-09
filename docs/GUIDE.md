@@ -1,7 +1,7 @@
 # Wameed: features and how-to
 
 - [For viewers](#for-viewers)
-- [For providers](#for-providers)
+- [For providers](#for-providers) ([merging](#merging-one-channel-one-movie-many-sources))
 - [Running a Wameed Node](#running-a-wameed-node)
 
 To install the app, see [INSTALL.md](../INSTALL.md). To understand the parts, see
@@ -49,8 +49,42 @@ Node is only for sharing one line among several viewers.
 3. **Check channels**: *Channels*. The same channel from different panels is merged into one,
    with its sources in order. You can rename channels, change their logos, hide them, group them
    and set the source order.
-4. **Choose movies and series**: *Movies & series*. Choose which categories viewers see. Adult
-   categories are hidden.
+4. **Clean up movies and series**: *Upstream panels → Movies & series rules* (see below).
+
+### Merging: one channel, one movie, many sources
+
+When you have more than one panel, the same channel or film usually exists several times
+("beIN Sports 1 HD" on one panel, "AR: BEIN SPORTS 1 FHD" on another). Wameed merges them, so the
+viewer sees **one** entry, and behind it the copies become **sources**.
+
+**Live channels**: *Channels & merges*
+- **Automatic:** clear spelling variants on the same panel are merged by themselves.
+- **Merge suggestions:** unclear cases (`+`, time-shift, `HD2`) and the same channel found on
+  **several panels** are listed as suggestions. Nothing is merged until you press **Merge**, or
+  **Accept all cross-provider** to take them all at once. **Ignore** hides a suggestion for good.
+- **Split:** open a merged channel and **Split** a source to make it a separate channel again.
+- **Source order:** inside a channel, move sources **↑ / ↓**. The first working source plays,
+  and the next one takes over automatically if it fails.
+- **Panel priority:** *Upstream panels*, the **↑ / ↓** buttons next to each panel set which panel
+  is tried first for every channel.
+- **Groups:** put channels into your own groups (for example *Sports*, *Kids*, *Lebanon*), with a
+  name, an Arabic name and a logo.
+
+**Movies and series (the library)**: automatic
+- Copies are matched by their **TMDB** id. When a panel gives no id, Wameed matches by title and
+  year, and accepts only a confident match.
+- The viewer sees one poster with **Source 1 · Source 2 · …**, each showing quality and Arabic
+  subtitles or audio. Panel names are never shown.
+- Titles appear in the viewer's language (Arabic or English), and search finds every name a title
+  is known by.
+- **Rules** (*Upstream panels → Movies & series rules*):
+  - **Arabic-friendly only:** hides titles with neither Arabic audio nor Arabic subtitles. You
+    can keep chosen dubs, such as Turkish.
+  - **No CAM / TS copies:** hides cinema recordings.
+  - **Hide uncertain duplicates:** hides a one-source leftover when a merged entry of the same
+    film already exists.
+- **Refresh catalogue** (*Nodes*) fetches the latest lists from the panels now, instead of
+  waiting for the next automatic refresh.
 
 ### Customers
 | I want to… | How |

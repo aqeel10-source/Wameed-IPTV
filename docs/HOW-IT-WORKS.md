@@ -39,7 +39,7 @@ A web admin used by **providers** (the people who give subscriptions). It handle
 - **Channel merging**: the same channel from several panels becomes one channel with several
   sources, in the provider's chosen order.
 - **Movies and series merging**: one entry per title with *Source 1 · Source 2 · …*, matched by
-  TMDB.
+  TMDB. See [Merging](GUIDE.md#merging-one-channel-one-movie-many-sources).
 - **Line status**: whether each upstream line is working, expired, banned, has a wrong password,
   or has no screens left.
 - **Nodes**: pairing, health, viewers, bandwidth, and a "refresh catalogue" action.
