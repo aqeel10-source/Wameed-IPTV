@@ -1,0 +1,61 @@
+<p align="center"><img src="screenshots/banner.png" alt="Wameed" width="640"></p>
+
+# Wameed · وميض
+
+**Everything you watch, in a flash.** Wameed is an IPTV player built for the TV first. It runs on
+**Android TV, Google TV, NVIDIA Shield, Chromecast with Google TV and Android phones**, in
+**Arabic and English**.
+
+> Wameed is only a player. It does **not** provide, sell or host any channels, movies or series.
+> You sign in with the service you already have.
+
+**Download:** [wameed.aq10.top/wameed-tv.apk](https://wameed.aq10.top/wameed-tv.apk) ·
+**Downloader code: `9814116`** · Install guide: [INSTALL.md](INSTALL.md)
+
+---
+
+## Highlights
+
+- **Sign in with a 6-character code** from your provider. There is nothing else to type with the
+  remote. A server address with username and password (Xtream Codes), or an M3U link, also works.
+- **Live TV** with channel groups and favourites. Switching channels is fast, and the app recovers
+  by itself when a stream stalls.
+- **Movies and series** with posters, plots, cast and ratings. Titles appear **in your language**
+  (Arabic or English).
+- **Search by any name:** Arabic, English or the original title.
+- **Choose a source** when a title is available more than once (*Source 1 · Source 2 · …*). Each
+  source shows its quality (4K / FHD / HD) and whether it has Arabic subtitles or Arabic audio.
+  This works for movies and for series.
+- **Continue watching**, watched marks, next-episode autoplay, and audio and subtitle selection.
+- Built for the **remote control**, with D-pad focus everywhere, and a full **right-to-left** layout
+  in Arabic.
+- **Automatic updates** inside the app.
+
+## Screenshots
+
+| Home | Live TV |
+|---|---|
+| ![Home](screenshots/01-home.jpg) | ![Live TV](screenshots/02-live-tv.jpg) |
+| **Movies** | **Choose a source (movie)** |
+| ![Movies](screenshots/03-movies.jpg) | ![Movie sources](screenshots/04-movie-sources.jpg) |
+| **Series** | **Choose a source (series)** |
+| ![Series](screenshots/05-series.jpg) | ![Series sources](screenshots/06-series-sources.jpg) |
+
+## Requirements
+
+- One of these devices:
+  - Android TV or Google TV 7.0 or newer, such as NVIDIA Shield, Chromecast with Google TV, Mi Box,
+    or a TV with Google TV;
+  - an Android phone or tablet with Android 7.0 or newer.
+- An IPTV subscription from your provider: a Wameed code, or Xtream Codes or M3U details.
+
+## Privacy
+
+Your sign-in details stay on the device, encrypted. Wameed never shows them or exports them.
+Movie and series details come from [TMDB](https://www.themoviedb.org/). This product uses the TMDB
+API but is not endorsed or certified by TMDB.
+
+---
+
+<sub>This repository is the public page for Wameed: screenshots and the install guide. New releases
+are published at wameed.aq10.top.</sub>
