@@ -9,7 +9,7 @@
 > Wameed is only a player. It does **not** provide, sell or host any channels, movies or series.
 > You sign in with the service you already have.
 
-**Download:** [wameed.aq10.top/wameed-tv.apk](https://wameed.aq10.top/wameed-tv.apk) ·
+**Download:** [wameed.stream/wameed-tv.apk](https://wameed.stream/wameed-tv.apk) ·
 **Downloader code: `9814116`** · Install guide: [INSTALL.md](INSTALL.md)
 
 ---
@@ -58,4 +58,4 @@ API but is not endorsed or certified by TMDB.
 ---
 
 <sub>This repository is the public page for Wameed: screenshots and the install guide. New releases
-are published at wameed.aq10.top.</sub>
+are published at wameed.stream.</sub>

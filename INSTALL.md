@@ -15,7 +15,7 @@ Wameed is not in the Play Store yet, so you install it directly. It takes about 
 ### 2. Install with Downloader
 1. On the TV, install **Downloader** (by AFTVnews) from the Google Play Store.
 2. Open Downloader, type the code **`9814116`** and press **Go**.
-   You can also type the address `wameed.aq10.top/wameed-tv.apk` instead.
+   You can also type the address `wameed.stream/wameed-tv.apk` instead.
 3. When the download finishes, choose **Install**, then **Done**.
 4. Wameed is now installed. If Downloader offers to delete the downloaded file, you can say yes.
 
@@ -27,7 +27,7 @@ Wameed is not in the Play Store yet, so you install it directly. It takes about 
    gave you.
 
 ## Android phone or tablet
-1. On the phone, open **wameed.aq10.top/wameed-tv.apk** in Chrome and download it.
+1. On the phone, open **wameed.stream/wameed-tv.apk** in Chrome and download it.
 2. Open the downloaded file. If the phone asks, allow **Install unknown apps** for Chrome.
 3. Install it, open Wameed, choose the language and sign in with your code.
 
