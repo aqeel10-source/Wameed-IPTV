@@ -106,7 +106,7 @@ are published at wameed.stream.</sub>
 
 <sub>**Keywords:** IPTV player · IPTV proxy · IPTV restream · IPTV relay · IPTV panel manager ·
 Xtream Codes player · Xtream Codes proxy · M3U player · M3U playlist proxy · HDHomeRun emulator ·
-Android TV IPTV app · Google TV IPTV · NVIDIA Shield IPTV · Chromecast IPTV · Fire TV ·
+Android TV IPTV app · Google TV IPTV · NVIDIA Shield IPTV · Chromecast IPTV ·
 Arabic IPTV player · مشغل IPTV عربي · IPTV failover · stream sharing · multi-provider IPTV ·
 channel merge · VOD · movies and series · TMDB · Docker IPTV proxy · self-hosted IPTV ·
 Downloader code · وميض</sub>
