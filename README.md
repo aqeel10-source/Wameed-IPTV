@@ -31,7 +31,7 @@
 
 **Three types of user**:
 - **Viewers** watch, using only a code.
-- **Providers** sign up themselves and manage only their own customers.
+- **Providers** sign up themselves (a Telegram account is required) and manage only their own customers.
 - **The platform owner** sees providers and health, never their customers.
 
 📖 **[How it works](docs/HOW-IT-WORKS.md)** · **[Features and how-to](docs/GUIDE.md)** ·

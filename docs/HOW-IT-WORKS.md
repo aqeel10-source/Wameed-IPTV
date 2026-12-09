@@ -6,6 +6,18 @@ manages everything from the Server, and only some providers run a Node.
 
 ![Wameed architecture](../screenshots/architecture.png)
 
+## Words used in these pages
+
+| Word | Meaning |
+|---|---|
+| **Panel** | The IPTV service you buy from, reached with an address, username and password. |
+| **Line** | One username and password on a panel, meaning one subscription. |
+| **Connections / screens** | How many streams a line or customer may play at the same time. |
+| **Provider** | Whoever gives viewers their access: a reseller, or simply you for your family. |
+| **Customer** | One viewer account created by a provider. Each customer gets a 6-character code. |
+| **Xtream Codes / M3U** | The two common ways IPTV services hand out channels. Wameed supports both. |
+| **Docker** | Free software that runs ready-made programs ("containers") such as Wameed Node. |
+
 ## The three components
 
 ### 1. Wameed Player: the app
@@ -59,7 +71,7 @@ Each customer is set to one of two modes. The provider chooses it per customer i
 | What the provider needs | Only a Wameed Server account | A Server account plus a machine running Wameed Node |
 | Best for | Each customer has their **own** line(s) with enough connections | **One** line is shared by several viewers, such as a family with one subscription |
 | Failover | The app switches between the customer's own lines | The node switches between all its sources |
-| Ports, DNS, firewall | None | One stream port open (default 34343) |
+| Ports, DNS, firewall | None | Inbound: the stream port (default 34343). Outbound: 443 to the Server, which home internet always allows. |
 
 In both modes the customer simply types their code, and the app is told which mode applies.
 
@@ -71,8 +83,14 @@ In both modes the customer simply types their code, and the app is told which mo
 | **Provider (provider-admin)** | Wameed Server admin | Signs up by themselves, then manages their own panels, customers, codes, merges, nodes and alerts. Sees **only** their own customers. |
 | **Platform owner** | Wameed Server (owner view) | Sees providers, nodes and overall health, and can suspend a provider. Never sees another provider's customers. |
 
-Anyone can be a provider for their own family: sign up, add your subscription, create a customer
-for each family member, and send each one their code.
+**Which setup do I need?**
+- **Every viewer has their own subscription:** use **Direct mode**. You only need a Server account;
+  there is nothing to install.
+- **One subscription for the whole family:** use **Node mode**. Run a Wameed Node, create one
+  customer per person, and set each to *Via node*.
+
+A line with 1 connection serves everyone while they watch the **same** channel. Watching
+**different** channels at the same time needs one connection per channel.
 
 ## Privacy and safety
 
