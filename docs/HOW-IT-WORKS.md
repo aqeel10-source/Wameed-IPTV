@@ -4,20 +4,7 @@ Wameed is made of three parts: the **Wameed Player** (the app), the **Wameed Ser
 **Wameed Node**. Viewers only ever see the Player. The provider who gives them their subscription
 manages everything from the Server, and only some providers run a Node.
 
-```mermaid
-flowchart LR
-    subgraph Direct mode
-      P1[IPTV panel] -- video --> A1[Wameed Player]
-    end
-    subgraph Node mode
-      P2[IPTV panel] -- video --> N[Wameed Node]
-      N -- video --> A2[Wameed Player]
-      N -- video --> A3[Wameed Player]
-    end
-    S[(Wameed Server)] -. settings only, no video .-> A1
-    S -. settings only, no video .-> N
-    S -. settings only, no video .-> A2
-```
+![Wameed architecture](../screenshots/architecture.png)
 
 ## The three components
 

@@ -16,6 +16,8 @@
 
 ## The Wameed platform
 
+![Wameed architecture](screenshots/architecture.png)
+
 | Part | What it is | Who uses it |
 |---|---|---|
 | **Wameed Player** | The TV and phone app shown below | Viewers |
