@@ -63,10 +63,9 @@ viewer sees **one** entry, and behind it the copies become **sources**.
   **several panels** are listed as suggestions. Nothing is merged until you press **Merge**, or
   **Accept all cross-provider** to take them all at once. **Ignore** hides a suggestion for good.
 - **Split:** open a merged channel and **Split** a source to make it a separate channel again.
-- **Source order:** inside a channel, move sources **↑ / ↓**. The first working source plays,
+- **Source order:** set by **panel priority**. In *Upstream panels*, the **↑ / ↓** buttons next to
+  each panel choose which panel is tried first for every channel. The first working source plays,
   and the next one takes over automatically if it fails.
-- **Panel priority:** *Upstream panels*, the **↑ / ↓** buttons next to each panel set which panel
-  is tried first for every channel.
 - **Groups:** put channels into your own groups (for example *Sports*, *Kids*, *Lebanon*), with a
   name, an Arabic name and a logo.
 
